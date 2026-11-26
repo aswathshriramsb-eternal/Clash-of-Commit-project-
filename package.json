@@ -1,0 +1,36 @@
+{
+  "name": "collaborative-canvas",
+  "version": "2.0.0",
+  "description": "High-Performance Offline-First Collaborative Canvas with CRDT & Telemetry",
+  "scripts": {
+    "dev": "node ./node_modules/vite/bin/vite.js",
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "start": "node server.js",
+    "relay": "node server.js",
+    "test": "node tests/crdt/acceptance.test.js",
+    "test:features": "node tests/features_test.js",
+    "test:fuzz": "node tests/crdt_fuzz.test.js",
+    "test:scale": "node tests/benchmark_scale.js",
+    "test:load": "node tests/load_test.js",
+    "test:all": "node tests/crdt/acceptance.test.js && node tests/crdt_fuzz.test.js && node tests/features_test.js && node tests/benchmark_scale.js && node tests/load_test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0",
+    "pdfkit": "^0.21.0",
+    "pixi.js": "^8.8.1",
+    "pptxgenjs": "^4.0.1",
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.0",
+    "xlsx": "^0.18.5",
+    "y-indexeddb": "^9.0.12",
+    "y-webrtc": "^10.3.0",
+    "y-websocket": "^1.5.4",
+    "yjs": "^13.6.23"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}
